@@ -4,7 +4,7 @@ title: Five Organizations Launch New Network to Accelerate Seafood Sustainabilit
 date: 2026-10-21
 teaser-text: The new initiative brings together science, fisheries and aquaculture improvement, seafood businesses, markets, and finance to catalyze positive change for fisheries, seafood markets, community resilience, and ocean health.
 hero-image: https://s3.us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/hero+photos/Beacon+Launch.png
-featured: TRUE
+featured: FALSE
 ---
 
 [繁體中文版](https://s3.us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/supporting+documents/BEACON+Launch_+21+October+2026_TC.pdf) 
