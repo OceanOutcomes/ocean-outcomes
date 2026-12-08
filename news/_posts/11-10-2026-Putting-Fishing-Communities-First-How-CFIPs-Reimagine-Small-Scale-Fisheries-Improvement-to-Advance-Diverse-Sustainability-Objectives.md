@@ -2,7 +2,7 @@
 layout: news
 title: Putting Fishing Communities First
 date: 2026-11-10
-teaser-text: How C-FIPs Reimagine Small-Scale Fisheries Improvement to Advance Diverse Sustainability Objectives
+teaser-text: What happens when fishing communities, rather than commodities, are at the heart of fisheries improvement? Explore how a community-led approach is delivering meaningful environmental, social, and economic outcomes in Costa Rica.
 hero-image: https://s3.us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/news+and+analysis/Putting+Fishing+Communities+First/Aguilera-Yucatan-6.png
 featured: TRUE
 ---
