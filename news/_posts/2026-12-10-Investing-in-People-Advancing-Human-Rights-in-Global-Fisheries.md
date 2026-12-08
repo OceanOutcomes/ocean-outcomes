@@ -24,7 +24,7 @@ At Ocean Outcomes, that means investing in people, strengthening partnerships, a
 ![OF+HRD.png](https://s3.us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/news+and+analysis/Human+Rights+Day+2026/OF+HRD+3.png)
 *Photo Credit: One-Forty*
 
-**Human rights commitments become meaningful when they bring about change for workers.** And that change comes about when those whose lives are affected by fisheries improvement have a meaningful role in shaping it. Alongside our partners, we're working to translate global commitments into tangible improvements on the water — on board fishing vessels, in ports, and within fishing communities.
+Human rights commitments become meaningful when they bring about change for workers. And that change comes about when those whose lives are affected by fisheries improvement have a meaningful role in shaping it. Alongside our partners, we're working to translate global commitments into tangible improvements on the water — on board fishing vessels, in ports, and within fishing communities.
 
 ![HRD+DRAWING.png](https://s3.us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/news+and+analysis/Human+Rights+Day+2026/HRD+DRAWING.png)
 
