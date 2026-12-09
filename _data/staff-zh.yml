@@ -42,6 +42,13 @@
   image: https://s3.us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/staff+photos/Kims+headshot.png
   bio: |
     金博士是一位漁業研究員，在鯨豚研究、鮪魚資源管理和國際漁業治理領域擁有40多年的經驗。他擁有釜慶國立大學漁業科學博士學位，並在此獲得了碩士和學士學位。金恩博士曾擔任韓國政府科學家，代表韓國出席國際捕鯨委員會（IWC）和所有五個主要鮪魚區域漁業管理組織（RFMO），在資料收集、資源評估、合規和管理決策方面擁有豐富的經驗。在國家漁業研究與發展研究所（NFRDI）任職期間，他領導建立了鯨類研究中心，並致力於為實施模式二科學、後常規科學和強制性科學創造必要的條件，以用於漁業資源的維護和管理。他目前是永續漁業諮詢與研究中心 (CRCSF) 的創始人，該中心支持永續漁業，專注於漁業改善計畫和韓國捕撈漁業認證。  
+- name: 郭珮嫻
+  contractor: False
+  title: 臺灣社會責任專員
+  image: https://s3.us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/staff+photos/Shay+Headshot.png
+  bio: |
+    郭珮嫻具備政府政策、海洋治理、環境保護及人權倡議等跨領域經驗，致力推動臺灣漁業的永續發展與社會責任。曾任職於政府部門及國際非政府組織，使她得以從政策制定、產業實務與公民社會倡議等不同面向，掌握跨部門合作與推動改革的契機。加入 Ocean Outcomes 前，她曾擔任綠色和平東亞分部海洋專案主任，透過政策分析、策略倡議及跨部門協作，推動遠洋漁業人權盡職調查，並與政府機關、漁業產業公協會、國際組織及民間團體建立合作關係。此前，她曾任職於經濟部美國及加拿大事務科，負責籌辦高層雙邊交流，並參與立法院報告及政策溝通文件的撰擬，累積國際經貿合作及政策溝通的實務經驗。
+
 
 - name: Kevin Lin, 林凱文
   contractor: false
@@ -69,7 +76,7 @@
 
 - name: Iván Martínez-Tovar
   contractor: false
-  title: 資深漁業科學家
+  title: 漁業科學與技術服務總監
   email:
   image: https://s3-us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/staff+photos/Ivan_staffphoto.png
   bio: |
