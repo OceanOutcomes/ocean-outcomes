@@ -94,7 +94,7 @@ By working alongside communities, partners, and supply chains, we are helping bu
 ---
 ##Stories from the Field: Latin America
 
-* [Investing in People — Advancing Human Rights in Global Fisheries](https://www.oceanoutcomes.org/news/investing-in-people-advancing-human-rights-in-global-fisheries/)
+* [Investing in People — Advancing Human Rights in Global Fisheries](https://www.oceanoutcomes.org/news/Investing-in-People-Advancing-Human-Rights-in-Global-Fisheries/)
 * [Putting Fishing Communities First](/news/Putting-Fishing-Communities-First-How-CFIPs-Reimagine-Small-Scale-Fisheries-Improvement-to-Advance-Diverse-Sustainability-Objectives/)
 * [Beyond Commodities: Centering Communities in Fisheries Improvement Efforts](https://onlinelibrary.wiley.com/doi/epub/10.1111/fme.70123?domain=author&token=MIWZJEVN3AQAQZDFMUGG)
 * [Ocean Outcomes finding success with more tailored, community-focused C-FIP approach to fisheries improvement](https://www.seafoodsource.com/news/environment-sustainability/ocean-outcomes-finding-success-with-more-tailored-community-focused-c-fip-approach-to-improving-fisheries)

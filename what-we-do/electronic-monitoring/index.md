@@ -67,7 +67,7 @@ In practice, Wi-Fi has proven to be critical, transforming EM from a monitoring 
 ---
 ##Stories from the Field: Electronic Monitoring 
 
-* [Investing in People — Advancing Human Rights in Global Fisheries](https://www.oceanoutcomes.org/news/investing-in-people-advancing-human-rights-in-global-fisheries/)
+* [Investing in People — Advancing Human Rights in Global Fisheries](https://www.oceanoutcomes.org/news/Investing-in-People-Advancing-Human-Rights-in-Global-Fisheries/)
 * [Opportunities for Advancing Transparency through Technology in Taiwan’s Tuna Fleet](https://www.oceanoutcomes.org/news/opportunities-for-advancing-transparency-through-technology-in-taiwans-tuna-fleet/)
 * [Global Tuna Fisheries to See Major Expansion of Crew Connectivity to Enable Worker Protections](https://www.oceanoutcomes.org/news/Global-Tuna-Fisheries-to-See-Major-Expansion-of-Crew-Connectivity-to-Enable-Worker-Protections/)
 * [From Research to Reform — Building Better Fisheries Governance in South Korea](https://www.oceanoutcomes.org/news/from-research-to-reform-building-better-fisheries-governance-in-south-korea/)

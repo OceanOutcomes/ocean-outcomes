@@ -75,7 +75,7 @@ Together, these efforts reflect our broader approach: linking on-the-water impro
 ---
 ##Stories from the Field: East Asia
 
-* [Investing in People — Advancing Human Rights in Global Fisheries](https://www.oceanoutcomes.org/news/investing-in-people-advancing-human-rights-in-global-fisheries/)
+* [Investing in People — Advancing Human Rights in Global Fisheries](https://www.oceanoutcomes.org/news/Investing-in-People-Advancing-Human-Rights-in-Global-Fisheries/)
 * [Five Organizations Launch New Network to Accelerate Seafood Sustainability Across East Asia](https://www.oceanoutcomes.org/news/five-organizations-launch-new-network-to-accelerate-seafood-sustainability-across-east-asia/)
 * [Opportunities for Advancing Transparency through Technology in Taiwan’s Tuna Fleet](https://www.oceanoutcomes.org/news/opportunities-for-advancing-transparency-through-technology-in-taiwans-tuna-fleet/)
 * [Global Tuna Fisheries to See Major Expansion of Crew Connectivity to Enable Worker Protections](https://www.oceanoutcomes.org/news/Global-Tuna-Fisheries-to-See-Major-Expansion-of-Crew-Connectivity-to-Enable-Worker-Protections/)
