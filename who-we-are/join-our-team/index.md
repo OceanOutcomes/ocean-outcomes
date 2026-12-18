@@ -11,7 +11,7 @@ weight: 5
 
 <a href="https://app.trinethire.com/companies/38810-ocean-outcomes/jobs/127490-asia-pacific-social-responsibility-manager" target="_blank">**Asia Pacific Social Responsibility Manager**</a> 
 
-Join our growing social responsibility team and help advance human rights and decent work across the seafood industry. Ocean Outcomes is seeking a collaborative, experienced professional to strengthen regional partnerships, advance human rights due diligence, and support practical solutions that improve working conditions in distant-water fisheries across Northeast Asia.
+Join our growing social responsibility team and help advance human rights and decent work across the seafood industry. Ocean Outcomes is seeking a collaborative, experienced professional to strengthen regional partnerships, advance human rights due diligence, and support practical solutions that improve working conditions in distant-water fisheries across East Asia. 
 
 <a href="https://app.trinethire.com/companies/38810-ocean-outcomes/jobs/127490-asia-pacific-social-responsibility-manager" target="_blank">This is a full-time, remote position based in the Asia Pacific region. Application review begins January 25, 2027.</a> 
 
