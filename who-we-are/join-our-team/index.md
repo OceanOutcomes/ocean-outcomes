@@ -1,6 +1,6 @@
 ---
 layout: page 
-title: Get Involved
+title: Get Involved (We're Hiring!)
 subtitle: Do you care as much about sustainable fisheries as we do? Here are a few ways to contribute.
 landing-image: https://s3-us-west-2.amazonaws.com/staticassets.oceanoutcomes.org/rollover+images/join-our-team-rollover.jpg
 hero-image:
@@ -8,6 +8,12 @@ teaser-text: An estimated 3 billion people worldwide depend on seafood as their 
 weight: 5
 ---
 ##Career and volunteer opportunities
+
+<a href="https://app.trinethire.com/companies/38810-ocean-outcomes/jobs/127490-asia-pacific-social-responsibility-manager" target="_blank">**Asia Pacific Social Responsibility Manager**</a> 
+
+Join our growing social responsibility team and help advance human rights and decent work across the seafood industry. Ocean Outcomes is seeking a collaborative, experienced professional to strengthen regional partnerships, advance human rights due diligence, and support practical solutions that improve working conditions in distant-water fisheries across East Asia. 
+
+<a href="https://app.trinethire.com/companies/38810-ocean-outcomes/jobs/127490-asia-pacific-social-responsibility-manager" target="_blank">*This is a full-time, remote position based in the Asia Pacific region. Application review begins January 25, 2027*.</a> 
 
 We’re always interested in connecting with folks who are creative, motivated, and passionate about fisheries, sustainable seafood and ocean health. If you’re interested in volunteering or want to be kept in mind for future job opportunities, [please drop us a note] (/contact) explaining your interest in our work! Feel free to include a link to a resume, portfolio, LinkedIn profile, or whatever else you have to share.
 
